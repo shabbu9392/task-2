@@ -1,0 +1,13 @@
+---INSERT INTO 
+INSERT INTO products (product_id, name, price)
+VALUES (1, 'Laptop', 55000);
+-- Using NULL explicitly
+INSERT INTO users (user_id, name, email)
+VALUES (1, 'Shabana', NULL);
+---UPDATE
+UPDATE users
+SET email = 'shabana@gmail.com'
+WHERE user_id = 1;
+---DELETE 
+DELETE FROM products
+WHERE product_id = 10;
